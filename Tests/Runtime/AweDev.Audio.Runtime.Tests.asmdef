@@ -1,0 +1,21 @@
+{
+  "name": "AweDev.Audio.Runtime.Tests",
+  "rootNamespace": "AweDev.Audio.Tests",
+  "references": [
+    "AweDev.Audio.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "noEngineReferences": false
+}

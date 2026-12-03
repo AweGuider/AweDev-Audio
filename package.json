@@ -1,0 +1,53 @@
+{
+  "name": "com.awedev.audio",
+  "version": "0.1.0",
+  "displayName": "AweDev Audio",
+  "description": "Reusable cue-based audio service, Unity backend, optional FMOD backend boundary, and editor validation tools for Unity projects.",
+  "unity": "2022.3",
+  "license": "MIT",
+  "files": [
+    "Runtime",
+    "Runtime.meta",
+    "Editor",
+    "Editor.meta",
+    "Tests",
+    "Tests.meta",
+    "Samples~",
+    "Documentation~",
+    "README.md",
+    "README.md.meta",
+    "CHANGELOG.md",
+    "CHANGELOG.md.meta",
+    "LICENSE.md",
+    "LICENSE.md.meta",
+    "package.json",
+    "package.json.meta"
+  ],
+  "keywords": [
+    "audio",
+    "sound",
+    "cue",
+    "unity",
+    "fmod"
+  ],
+  "author": {
+    "name": "AweDev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AweGuider/AweDev-Audio.git"
+  },
+  "documentationUrl": "https://github.com/AweGuider/AweDev-Audio/blob/main/Documentation~/audio-system.md",
+  "changelogUrl": "https://github.com/AweGuider/AweDev-Audio/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/AweGuider/AweDev-Audio/blob/main/LICENSE.md",
+  "bugs": {
+    "url": "https://github.com/AweGuider/AweDev-Audio/issues"
+  },
+  "samples": [
+    {
+      "displayName": "Starter Audio Setup",
+      "description": "Importable AudioManager prefab with Music, SFX, UI, and Ambience AudioSource mappings for a new project.",
+      "path": "Samples~/Starter Audio Setup"
+    }
+  ]
+}
